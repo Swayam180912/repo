@@ -1,7 +1,0 @@
-user: Hi
-bot: Hi, How are you?
-user: I am good, how are you?
-bot: I am good too thanks for asking!
-user: What's your name?
-bot: My name is Bot.
-user: 
